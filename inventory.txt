@@ -1,0 +1,10 @@
+Vitamin C Serum 30ml, GlowLab, 900, 120, 1100, 10
+Niacinamide Serum 10%, PureDerm, 1500, 30, 280, 10
+Sunscreen SPF 50, SunShield, 2000, 20, 180, 10
+Aloe Vera Gel, AloeFresh, 1800, 10, 90, 10
+Anti-Aging Night Cream, LuxeSkin, 300, 250, 0, 1
+Retinol Night Serum, DermaCare, 100, 150, 0, 1
+Rose Water Toner, PetalPure, 800, 15, 140, 10
+Moisturizing Lotion, SoftSkin Nepal, 1200, 40, 380, 10
+Lip Balm, LipLove, 1000, 20, 190, 10
+Clay Face Mask, ClearSkin, 700, 100, 950, 10
